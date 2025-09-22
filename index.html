@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Welcome to Our Website</title>
+
+    <!--Link to external JS file-->
+    <script src="js/welcome.js"></script>
+
+    <!--Inline JS using variables-->
+    <script>
+
+        var myStore = "House and Home"
+        var totalProducts = 10;
+
+        alert("Welcome to " + myStore + ", we offer a total of " + totalProducts + " essential products your home needs!");
+
+    </script>
+
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+
+    <script>
+        $(document).ready(function () {
+            $("p").click(function () {
+                $(this).hide();
+            });
+        });
+    </script>
+
+</head>
+
+<body>
+    <h1>Welcome to Our Household Products Website</h1>
+    <p>Explore our wide range of products designed to make your home comfortable and stylish.</p>
+
+
+</body>
+
+</html>
